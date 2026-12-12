@@ -2,6 +2,13 @@
 # Fields: title, url, review (short, markdown allowed), tags (list),
 #         read (YYYY-MM-DD), published (optional, YYYY-MM-DD)
 
+- title: "Unhobbling agent harnesses"
+  url: https://claude.dev/blog/unhobbling-agent-harnesses/
+  published: 2026-12-08
+  read: 2026-12-12
+  review: "Newer models don't need old scaffolding: extra checks and reviewers raised cost by 23–89% with no accuracy gain. Practical flow: model improves -> `claude update` -> run `/doctor prompt-audit` on CLAUDE.md and skills, then verify with your own evals."
+  tags: [ai, claude-code, agents]
+
 - title: "AI is Changing the Cross-Platform Decision Matrix"
   url: https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/
   published: 2026-11-20
