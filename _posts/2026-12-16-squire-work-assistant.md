@@ -69,7 +69,7 @@ The app has three layers, and I wrote only the top one. Disclosure: the other tw
 
 The `modules` list is important. Lua code is sandboxed and can load only what its entry declares. Access to everything else is denied by default, and I like that in an app that reads my inbox. Long-running work lives in supervised processes that exchange messages, like in Erlang.
 
-[KickSide](https://kickside.ai) is a source-available application platform built from Wippy entries. It brings the things I didn't want to write again: users and login, a web shell, OAuth connections, knowledge bases, scheduling, an agent runtime and an MCP server (MCP is the protocol that coding agents use to call external tools).
+[KickSide](https://kickside.ai) is a source-available application platform built from Wippy entries. It brings the things I didn't want to write again: users and login, a web shell, OAuth connections, knowledge bases, scheduling, an agent runtime and an MCP server.
 
 KickSide and the Wippy libraries come as modules from the [Wippy Hub](https://hub.wippy.ai/), and you add only the ones you need. My instance has about 40 KickSide modules, and most of them are there because other modules need them. These are the ones Squire relies on most:
 
