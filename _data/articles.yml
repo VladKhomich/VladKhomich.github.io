@@ -2,6 +2,13 @@
 # Fields: title, url, review (short, markdown allowed), tags (list),
 #         read (YYYY-MM-DD), published (optional, YYYY-MM-DD)
 
+- title: "Vertical Slices Aged Better Than Layered Architecture in the AI Era"
+  url: https://www.milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents
+  published: 2026-12-12
+  read: 2026-12-16
+  review: "It's time even die-hard fans of layered architecture looked at alternatives."
+  tags: [architecture, ai-accelerated-development, dotnet]
+
 - title: "Unhobbling agent harnesses"
   url: https://claude.dev/blog/unhobbling-agent-harnesses/
   published: 2026-12-08
